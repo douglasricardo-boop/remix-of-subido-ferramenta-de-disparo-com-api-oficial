@@ -1,0 +1,47 @@
+project_id = "fhpmjqqktismcofhkoll"
+
+# Cada function confere o chamador por conta própria (_shared/auth.ts, assinatura
+# da Meta/Zernio, segredo do agendador). A Meta, a Zernio e o pg_cron não mandam JWT:
+# com o verify_jwt padrão o gateway os recusaria antes de a function rodar.
+
+[functions.ai-column-mapper]
+verify_jwt = false
+
+[functions.broadcast-processor]
+verify_jwt = false
+
+[functions.check-flow-timeouts]
+verify_jwt = false
+
+[functions.flow-executor]
+verify_jwt = false
+
+[functions.flow-webhook]
+verify_jwt = false
+
+[functions.generate-message-variations]
+verify_jwt = false
+
+[functions.meta-webhook]
+verify_jwt = false
+
+[functions.send-meta-message]
+verify_jwt = false
+
+[functions.store-meta-credentials]
+verify_jwt = false
+
+[functions.submit-template]
+verify_jwt = false
+
+[functions.sync-template-status]
+verify_jwt = false
+
+[functions.test-meta-connection]
+verify_jwt = false
+
+[functions.zernio-connect]
+verify_jwt = false
+
+[functions.zernio-webhook]
+verify_jwt = false

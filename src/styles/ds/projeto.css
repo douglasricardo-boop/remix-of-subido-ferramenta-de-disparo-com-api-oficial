@@ -1,0 +1,18 @@
+/* Adaptações do DS SUBIDO a este projeto (importado por último no main.tsx).
+   O projeto usa text-warning / bg-warning/10 / text-info como AVISO, não como
+   superfície: no DS, aviso é navy (sem semáforo, sem âmbar). Claro escrito com
+   :not(dark) para não sobrescrever o tema escuro (armadilha vista no Flow CRM). */
+:root:not([data-theme="dark"]):not(.dark),
+[data-theme="light"] {
+  --warning: 214 71% 14%; /* #0A1F3B */
+  --warning-foreground: 0 0% 100%;
+  --info: 214 71% 14%;
+  --info-foreground: 0 0% 100%;
+}
+[data-theme="dark"],
+.dark {
+  --warning: 220 37% 97%; /* #F4F6FA */
+  --warning-foreground: 214 71% 14%;
+  --info: 220 37% 97%;
+  --info-foreground: 214 71% 14%;
+}
